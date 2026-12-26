@@ -1,0 +1,23 @@
+{
+  "core_id": "arkanoid",
+  "krister_repo": "https://github.com/KriSTer-devel/Arcade-Arkanoid_KriSTer",
+  "name": "Arkanoid",
+  "category": "Arcade",
+  "upstream_repo": "https://github.com/MiSTer-devel/Arcade-Arkanoid_MiSTer.git",
+  "upstream_commit": "60913a349b816c6fc4ced4f6d14d91eb5e7b351c",
+  "template_repo": "https://github.com/KriSTer-devel/Template_KriSTer",
+  "main_repo": "https://github.com/KriSTer-devel/Main_KriSTer",
+  "vivado_tcl": "kv260/build_arkanoid_kv260.tcl",
+  "rtl_file_count": 6,
+  "pll": {
+    "vco_mhz": 900.0,
+    "err_pct": 0.0,
+    "mult_f": 18.0,
+    "divclk_divide": 1,
+    "clk0_divide_f": 18.75,
+    "clk1_divide": 19,
+    "clk2_divide": 19
+  },
+  "verification_status": "CONVERTED + RTL CHECKED (pending Vivado .bit.bin + morning KV260 HDMI test)",
+  "hdmi_status": "48.000MHz PLL (0.000% err), ADC_BUS inout fixed"
+}
